@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Random Twitpic Puzzle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧩 Random Twitpic Puzzle</h1>
+
+    <button id="btn">
+        Load Random Puzzle
+    </button>
+
+    <div id="referenceContainer">
+
+        <h3>Reference Image</h3>
+
+        <img id="referenceImage" src="">
+
+        <br>
+
+        <button id="toggleRef">
+            Hide Reference
+        </button>
+
+    </div>
+
+    <div id="stats">
+        Moves:
+        <span id="moves">0</span>
+
+        |
+
+        Time:
+        <span id="timer">0</span>s
+    </div>
+
+    <div id="board"></div>
+
+</div>
+
+<div id="winner">
+
+    <h2>🎉 Puzzle Solved!</h2>
+
+    <button id="playAgain">
+        New Puzzle
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
